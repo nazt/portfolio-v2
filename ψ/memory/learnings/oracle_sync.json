@@ -1,0 +1,5 @@
+oracle_learn({
+  pattern: "When building software or examples that will be used for teaching students, architectural simplicity drastically outweighs modern 'best practices'. A single HTML file with internal CSS provides immediate, visible causality.",
+  concepts: ["pedagogy", "simplicity", "zero-build", "html", "education"],
+  source: "rrr: portfolio-v2"
+})

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nat Weerawan - 1 Page CV</title>
+    <!-- Use a system font stack for maximum speed and simplicity, no external requests -->
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-color: #1e293b;
+            --light-bg: #f8fafc;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: #ffffff;
+            padding: 3rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.5rem;
+            color: #0f172a;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            font-size: 0.95rem;
+            color: #64748b;
+        }
+
+        .contact-info a {
+            color: var(--primary-color);
+            text-decoration: none;
+            margin: 0 0.5rem;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: #0f172a;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            margin: 0 0 0.2rem 0;
+            color: #334155;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .date {
+            font-size: 0.9rem;
+            color: #64748b;
+            font-weight: normal;
+        }
+
+        .organization {
+            font-style: italic;
+            color: #64748b;
+            margin-bottom: 0.8rem;
+            font-size: 1rem;
+        }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .skill-item strong {
+            display: block;
+            color: #334155;
+            margin-bottom: 0.2rem;
+        }
+
+        /* Essential Print Styles */
+        @media print {
+            body {
+                background-color: white;
+            }
+
+            .container {
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                max-width: 100%;
+            }
+
+            @page {
+                margin: 2cm;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header>
+            <h1>Nat Weerawan</h1>
+            <div class="subtitle">Doctor of Science | Full-stack Developer | IoT Engineer | AI Researcher</div>
+            <div class="contact-info">
+                <a href="https://github.com/nazt" target="_blank">GitHub: nazt</a> |
+                <a href="https://nat-weerawan.com" target="_blank">nat-weerawan.com</a>
+            </div>
+        </header>
+
+        <!-- Summary Section -->
+        <section>
+            <h2>Professional Summary</h2>
+            <p>Visionary engineer and community leader bridging the gap between embedded hardware, real-time edge
+                computing, and advanced artificial intelligence. Extensive experience developing End-to-End IoT
+                architectures, transitioning from maker culture to commercial, industrial-grade solutions. Currently
+                pioneering research in Agentic AI (SHRIMP Oracle) to explore the path toward Artificial General
+                Intelligence (AGI). Proven track record of leveraging open-source technology for tangible social and
+                environmental impact.</p>
+        </section>
+
+        <!-- Experience Section -->
+        <section>
+            <h2>Experience</h2>
+
+            <div>
+                <h3>Co-founder & Software Developer</h3>
+                <div class="organization">Maker Asia Co., Ltd.</div>
+                <ul>
+                    <li>Transformed maker culture into commercial, industrial-grade IoT solutions and health technology
+                        products.</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>President & Community Leader <span class="date">2014 – Present</span></h3>
+                <div class="organization">Chiang Mai Maker Club (CMMC)</div>
+                <ul>
+                    <li>Founded and lead an active "Community of Practice" bridging high-tech concepts with local SME
+                        applications.</li>
+                    <li>Democratized IoT, edge computing, and cloud architecture for the developer community, receiving
+                        government support to drive 'Thailand 4.0' policies.</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>IoT Engineer / Hardware Developer</h3>
+                <div class="organization">Climate Change Data Center (CCDC), Chiang Mai University</div>
+                <ul>
+                    <li>Designed firmware and data architecture for the <strong>DustBoy Network</strong>, an active,
+                        nationwide EPA-calibrated PM2.5 monitoring system driving public health policy and environmental
+                        tech activism.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects & Research Section -->
+        <section>
+            <h2>Core Projects & Research</h2>
+
+            <div>
+                <h3>SHRIMP Oracle (Agentic AI) <span class="date">2025 – 2026</span></h3>
+                <ul>
+                    <li>Founded a public research hub exploring the ecosystem of autonomous AI agents.</li>
+                    <li>Defined the 5 Oracle principles for AI development, focusing on behavior patterns, continuous
+                        learning, and exploring the shift from predictive systems to true 'knowing'.</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Pulga Open-Source MQTT Broker</h3>
+                <ul>
+                    <li>Architected an ultra-lightweight MQTT broker specifically for low-power embedded devices,
+                        drastically reducing local network latency and minimizing cloud dependency for secure edge
+                        computing.</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Energy Sustainability & Healthcare Tech</h3>
+                <ul>
+                    <li>Primary author of peer-reviewed research analyzing residential HVAC energy optimization using
+                        smart devices to reduce carbon footprints (Published in <em>Sustainability</em>, 2025).</li>
+                    <li>Co-developed the <strong>Heart Medi Box Alert</strong> (2020-2021), an "Assistive Intelligence"
+                        IoT device to ensure medication adherence for elderly cardiovascular patients.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section>
+            <h2>Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <strong>Programming Languages</strong>
+                    Python, JavaScript/Node.js, C++ (Arduino), Shell, PHP, Java
+                </div>
+                <div class="skill-item">
+                    <strong>IoT & Embedded Architecture</strong>
+                    MQTT, ESP8266, Sensor Calibration, Edge Computing, NB-IoT
+                </div>
+                <div class="skill-item">
+                    <strong>Data & Cloud Infrastructure</strong>
+                    End-to-End IoT, ETL pipelines, Flask APIs, Jupyter Notebooks, Docker
+                </div>
+                <div class="skill-item">
+                    <strong>Open Source Leadership</strong>
+                    1,100+ GitHub contributions, Arctic Code Vault Contributor
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section>
+            <h2>Education</h2>
+            <div>
+                <h3>Doctor of Science (DSc)</h3>
+                <div class="organization" style="margin-bottom: 0.2rem;">Chiang Mai University</div>
+            </div>
+            <div style="margin-top: 1rem;">
+                <h3>Economics</h3>
+                <div class="organization" style="margin-bottom: 0;">Thammasat University (Early Academic Foundation)
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
